@@ -3,19 +3,19 @@
   <h1>Friday Night Funkin' - DanKert Build</h1>
 </div>
 
-Адаптированная версия Friday Night Funkin' для мобильных устройств.
+An adapted version of Friday Night Funkin' for mobile devices.
 
 ---
 
-### Основные изменения
-* **Реклама**: Полностью отключена (вырезана из кода).
-* **Идентификация**: Пакет приложения изменен на `md.dankert.fnf`.
-* **CI/CD**: Настроена автоматическая сборка через GitHub Actions для получения актуальных артефактов.
+### Key Changes
+* **Ads**: Completely disabled (removed from the code).
+* **Identification**: The app package has been changed to `md.dankert.fnf`.
+* **CI/CD**: Automatic builds are set up via GitHub Actions to provide up-to-date artifacts.
 
 ---
 
 # Modding
-Вы можете изучить основы моддинга в нашей [документации](https://funkincrew.github.io/funkin-modding-docs/).
+You can learn the basics of modding in our [documentation](https://funkincrew.github.io/funkin-modding-docs/).
 
 # Credits
 * **ninjamuffin99** - Lead Programmer
